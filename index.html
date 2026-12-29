@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Web Page</title>
+
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #ffffff;
+      --text: #1c2430;
+      --link: #1d5fbf;
+      --line: #d5dbe3;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        color-scheme: dark;
+        --bg: #161b22;
+        --text: #e6ebf2;
+        --link: #7fb2ff;
+        --line: #333d4a;
+      }
+    }
+
+    body {
+      max-width: 40rem;
+      margin: 0 auto;
+      padding: 2rem 1.25rem;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      line-height: 1.6;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    a {
+      color: var(--link);
+    }
+
+    footer {
+      margin-top: 3rem;
+      border-top: 1px solid var(--line);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Hello, world!</h1>
+  </header>
+
+  <main>
+    <p>This is a basic web page. Replace this text with your own.</p>
+
+    <h2>A simple list</h2>
+    <ul>
+      <li>First item</li>
+      <li>Second item</li>
+      <li>Third item</li>
+    </ul>
+
+    <p><a href="https://developer.mozilla.org/en-US/docs/Web/HTML">Learn more about HTML</a></p>
+  </main>
+
+  <footer>
+    <p><small>Footer text goes here.</small></p>
+  </footer>
+
+</body>
+</html>
